@@ -4,7 +4,7 @@
 ! author: marceloparapa
 ! avatar: #9244e0
 
-! Eliminar portales de noticias
+! Eliminar portales de noticias:
 $discard,site=elpais.com
 $discard,site=elmundo.es
 $discard,site=abc.es
@@ -216,6 +216,7 @@ $discard,site=ecuadortimes.net
 $discard,site=cadena3.com
 $discard,site=elbocon.pe
 $discard,site=trome.pe
+$discard,site=trome.com
 $discard,site=gq.com
 $discard,site=laestrella.com.pa
 $discard,site=larazon.bo
@@ -259,8 +260,74 @@ $discard,site=correodelsur.com
 $discard,site=npy.com.py
 $discard,site=5dias.com.py
 $discard,site=exitonoticias.com
+$discard,site=vanguardia.com.mx
+$discard,site=notitarde.com.ve
+$discard,site=jambalayanews.com
+$discard,site=lamarea.com
+$discard,site=elsaltodiario.com
+$discard,site=cadenaser.com
+$discard,site=elnortedecastilla.es
+$discard,site=larioja.com
+$discard,site=heraldo.es
+$discard,site=diariodenavarra.es
+$discard,site=lavozdegalicia.es
+$discard,site=elcorreo.com
+$discard,site=diariodecadiz.es
+$discard,site=lasprovincias.es
+$discard,site=diariodesevilla.es
+$discard,site=unomasuno.com.mx
+$discard,site=lajornadadeoriente.com.mx
+$discard,site=diariodexalapa.com.mx
+$discard,site=nvinoticias.com
+$discard,site=imagen.com.mx
+$discard,site=radioformula.mx
+$discard,site=ellitoral.com
+$discard,site=diariopanorama.com
+$discard,site=infonegocios.info
+$discard,site=cronica.com.ar
+$discard,site=elquintopoder.cl
+$discard,site=chvnoticias.cl
+$discard,site=13.cl
+$discard,site=mega.cl
+$discard,site=depor.com
+$discard,site=expreso.com.pe
+$discard,site=panamericana.pe
+$discard,site=americatv.com.pe
+$discard,site=canaln.pe
+$discard,site=noticiascaracol.com
+$discard,site=cronicadelquindio.com
+$discard,site=laopinion.com.co
+$discard,site=ecuavisa.com
+$discard,site=eldiario.net
+$discard,site=unitel.bo
+$discard,site=caraotadigital.net
+$discard,site=globovision.com
+$discard,site=elimpulso.com
+$discard,site=hondudiario.com
+$discard,site=tunota.com
+$discard,site=soy502.com
+$discard,site=republica.gt
+$discard,site=confidencial.digital
+$discard,site=crhoy.com
+$discard,site=teletica.com
+$discard,site=delfino.cr
+$discard,site=telemetro.com
+$discard,site=critica.com.pa
+$discard,site=noticel.com
+$discard,site=metro.pr
+$discard,site=primerahora.com
+$discard,site=elvocero.com
+$discard,site=univision.com
+$discard,site=r7.com
+$discard,site=terra.com.br
+$discard,site=poder360.com.br
+$discard,site=nmas.com.mx
+$discard,site=gq.com.mx
+$discard,site=eldia.com.do
+$discard,site=razon.com.mx
+$discard,site=eldebate.com
 
-! Otros sitios
+! Otros sitios:
 $boost=1,site=catholic.com
 $boost=1,site=catholic.net
 $discard,site=pinterest.com
@@ -283,3 +350,14 @@ $discard,site=compellingtruth.org
 $discard,site=adventistas.org
 $discard,site=noticias.adventistas.org
 $discard,site=churchofjesuschrist.org
+$discard,site=es-us.noticias.yahoo.com
+$discard,site=exploregod.com
+$discard,site=discoverjesus.com
+$discard,site=larazon.es
+$discard,site=bibliatodo.com
+$discard,site=thebiblechat.com
+$discard,site=uncomo.com
+$discard,site=vidaeterna.org
+$discard,site=cgg.org
+$discard,site=versebyverseministry.org
+$discard,site=psg.church
