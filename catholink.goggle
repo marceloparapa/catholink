@@ -261,8 +261,8 @@ $discard,site=5dias.com.py
 $discard,site=exitonoticias.com
 
 ! Otros sitios
-$boost=3,site=catholic.com
-$boost=3,site=catholic.net
+$boost=1,site=catholic.com
+$boost=1,site=catholic.net
 $discard,site=pinterest.com
 $discard,site=scribd.com
 $discard,site=youtube.com
