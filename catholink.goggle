@@ -186,7 +186,8 @@ $discard,site=granma.cu
 $discard,site=juventudrebelde.cu
 
 ! Otros sitios
-$boost=10,site=catholic.com
+$boost=1,site=catholic.com
+$boost=1,site=catholic.net
 $discard,site=pinterest.com
 $discard,site=scribd.com
 $discard,site=youtube.com
