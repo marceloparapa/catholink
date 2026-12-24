@@ -3,7 +3,7 @@
 ! Author: marceloparapa
 ! Homepage: https://github.com/marceloparapa/catholink
 
-! Eliminar portales de noticias:
+! Eliminar portales de noticias
 $discard,site=elpais.com
 $discard,site=elmundo.es
 $discard,site=abc.es
@@ -184,7 +184,7 @@ $discard,site=cubadebate.cu
 $discard,site=granma.cu
 $discard,site=juventudrebelde.cu
 
-
+! Otros sitios
 $boost=10,site=catholic.com
 $discard,site=pinterest.com
 $discard,site=scribd.com
