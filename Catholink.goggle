@@ -1,5 +1,7 @@
 ! Title: catholink
-! Description: catholink
+! Description: elimina resultados no católicos
+! Author: marceloparapa
+! Homepage: https://github.com/marceloparapa/catholink
 
 ! Eliminar portales de noticias:
 $discard,site=elpais.com
