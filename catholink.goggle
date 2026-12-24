@@ -1,7 +1,8 @@
-! Title: catholink
-! Description: elimina resultados no católicos
-! Author: marceloparapa
-! Homepage: https://github.com/marceloparapa/catholink
+! name: catholink
+! description: catholink
+! public: true
+! author: marceloparapa
+! avatar: #9244e0
 
 ! Eliminar portales de noticias
 $discard,site=elpais.com
