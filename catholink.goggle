@@ -411,3 +411,6 @@ $discard,site=focusonthefamily.com
 $discard,site=christianpost.com
 $discard,site=evangelicalnews.com
 $discard,site=gotquestions.org
+$discard,site=facebook.com
+$discard,site=instagram.com
+$discard,site=x.com
