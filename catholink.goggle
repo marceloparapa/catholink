@@ -414,3 +414,5 @@ $discard,site=gotquestions.org
 $discard,site=facebook.com
 $discard,site=instagram.com
 $discard,site=x.com
+$discard,site=twitter.com
+$discard,site=open.spotify.com
