@@ -423,3 +423,4 @@ $discard,site=ivoox.com
 ! Sitios católicos
 $boost=1,site=catholic.com
 $boost=1,site=catholic.net
+$boost=1,site=infocatolica.com
