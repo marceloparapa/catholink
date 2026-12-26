@@ -419,6 +419,7 @@ $discard,site=creators.spotify.com
 $discard,site=tiktok.com
 $discard,site=podcasts.apple.com
 $discard,site=ivoox.com
+$discard,site=frasesbiblia.com
 
 ! Sitios católicos
 $boost=1,site=catholic.com
